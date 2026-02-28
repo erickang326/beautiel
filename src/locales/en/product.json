@@ -1,0 +1,47 @@
+{
+  "title": "Products",
+  "filter": {
+    "all": "All Products",
+    "category": "Category",
+    "skin_type": "Skin Type",
+    "price_range": "Price Range",
+    "sort_by": "Sort By"
+  },
+  "sort": {
+    "newest": "Newest",
+    "price_low": "Price: Low to High",
+    "price_high": "Price: High to Low",
+    "popular": "Most Popular"
+  },
+  "detail": {
+    "description": "Description",
+    "ingredients": "Ingredients",
+    "key_ingredients": "Key Ingredients",
+    "how_to_use": "How to Use",
+    "suitable_for": "Suitable For",
+    "features": "Features",
+    "reviews": "Reviews",
+    "in_stock": "In Stock",
+    "out_of_stock": "Out of Stock",
+    "quantity": "Quantity"
+  },
+  "categories": {
+    "cleanser": "Cleanser",
+    "toner": "Toner",
+    "serum": "Serum",
+    "moisturizer": "Moisturizer",
+    "sunscreen": "Sunscreen",
+    "mask": "Mask",
+    "eye_care": "Eye Care",
+    "lip_care": "Lip Care"
+  },
+  "skin_types": {
+    "oily": "Oily",
+    "dry": "Dry",
+    "combination": "Combination",
+    "sensitive": "Sensitive",
+    "normal": "Normal",
+    "all": "All Skin Types"
+  },
+  "image_disclaimer": "Image may differ from actual product"
+}

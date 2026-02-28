@@ -1,0 +1,56 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+.next
+out
+*.local
+
+# Auto-generated files
+next-env.d.ts
+tsconfig.tsbuildinfo
+
+# Claude Code local settings (PC별 다름)
+.claude/settings.local.json
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Reference projects (DO NOT COMMIT)
+reference/
+
+# Sensitive files
+**/serviceAccountKey.json
+**/credentials.json
+*.pem
+*.key
+
+# RAG embeddings (regenerate on deploy, too large for git)
+public/embeddings/knowledge-vectors.json
+
+# Playwright MCP logs/screenshots
+.playwright-mcp/
+test-*.png
+
+# Wrangler
+.wrangler/
+
+# OpenNext / Cloudflare
+.open-next/
+.dev.vars

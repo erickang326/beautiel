@@ -1,0 +1,60 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // 관리자 이메일 목록 확인 함수
+    function isAdmin() {
+      return request.auth != null &&
+        request.auth.token.email in [
+          'erickang365@gmail.com'
+          // 추가 관리자 이메일을 여기에 추가
+        ];
+    }
+
+    // 본인 확인 함수
+    function isOwner(userId) {
+      return request.auth != null && request.auth.uid == userId;
+    }
+
+    // Users 컬렉션 및 서브컬렉션
+    match /users/{userId} {
+      // 본인 또는 관리자만 읽기/쓰기 가능
+      allow read: if isOwner(userId) || isAdmin();
+      allow write: if isOwner(userId);
+
+      // Conversations 서브컬렉션 (AI 채팅)
+      match /conversations/{conversationId} {
+        // 본인 대화만 읽기/쓰기 가능
+        allow read, write: if isOwner(userId);
+      }
+    }
+
+    // Orders 컬렉션
+    match /orders/{orderId} {
+      // 본인 주문 또는 관리자만 읽기 가능
+      allow read: if request.auth != null &&
+        (resource.data.userId == request.auth.uid || isAdmin());
+      // 주문 생성은 인증된 사용자만
+      allow create: if request.auth != null;
+      // 수정은 관리자만
+      allow update: if isAdmin();
+    }
+
+    // Products 컬렉션 (있는 경우)
+    match /products/{productId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Product Images 컬렉션
+    match /productImages/{imageId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+
+    // Ingredients 컬렉션
+    match /ingredients/{ingredientId} {
+      allow read: if true;
+      allow write: if isAdmin();
+    }
+  }
+}

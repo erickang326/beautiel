@@ -1,0 +1,39 @@
+{
+  "title": "My Orders",
+  "empty": "You haven't placed any orders yet.",
+  "order_number": "Order #",
+  "placed_on": "Placed on",
+  "status": {
+    "pending": "Pending",
+    "paid": "Paid",
+    "processing": "Processing",
+    "shipped": "Shipped",
+    "delivered": "Delivered",
+    "cancelled": "Cancelled",
+    "refunded": "Refunded"
+  },
+  "detail": {
+    "title": "Order Details",
+    "items": "Order Items",
+    "shipping_address": "Shipping Address",
+    "payment_method": "Payment Method",
+    "order_summary": "Order Summary"
+  },
+  "tracking": {
+    "title": "Track Your Order",
+    "carrier": "Carrier",
+    "tracking_number": "Tracking Number",
+    "estimated_delivery": "Estimated Delivery",
+    "status": "Current Status",
+    "history": "Tracking History",
+    "track_button": "Track Package",
+    "no_tracking": "Tracking information not available yet."
+  },
+  "actions": {
+    "view_details": "View Details",
+    "track_order": "Track Order",
+    "cancel_order": "Cancel Order",
+    "reorder": "Order Again",
+    "contact_support": "Contact Support"
+  }
+}

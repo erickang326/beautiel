@@ -1,0 +1,60 @@
+{
+  "app": {
+    "name": "MyKoCo",
+    "tagline": "Votre voyage K-Beauty commence ici"
+  },
+  "nav": {
+    "home": "Accueil",
+    "products": "Produits",
+    "about": "À propos",
+    "journal": "Journal",
+    "cart": "Panier",
+    "account": "Compte",
+    "orders": "Mes commandes"
+  },
+  "hero": {
+    "title": "Votre voyage K-Beauty commence ici",
+    "subtitle": "Consultation skincare par IA avec des cosmétiques coréens authentiques",
+    "cta_shop": "Acheter maintenant",
+    "cta_consult": "Consultation IA"
+  },
+  "buttons": {
+    "add_to_cart": "Ajouter au panier",
+    "buy_now": "Acheter maintenant",
+    "checkout": "Paiement",
+    "continue_shopping": "Continuer mes achats",
+    "back": "Retour",
+    "submit": "Envoyer",
+    "cancel": "Annuler",
+    "save": "Sauvegarder",
+    "remove": "Supprimer",
+    "view_details": "Voir les détails",
+    "track_order": "Suivre la commande"
+  },
+  "cart": {
+    "title": "Votre panier",
+    "empty": "Votre panier est vide",
+    "subtotal": "Sous-total",
+    "shipping": "Livraison",
+    "tax": "Taxes",
+    "total": "Total",
+    "free_shipping": "Gratuit",
+    "checkout_note": "Livraison et taxes calculées au paiement"
+  },
+  "footer": {
+    "newsletter_title": "Inscrivez-vous à notre newsletter",
+    "newsletter_placeholder": "Entrez votre email",
+    "newsletter_button": "S'inscrire",
+    "copyright": "© 2025 MyKoCo. Tous droits réservés."
+  },
+  "language": {
+    "select": "Choisir la langue",
+    "current": "Langue"
+  },
+  "loading": "Chargement...",
+  "error": {
+    "general": "Une erreur s'est produite. Veuillez réessayer.",
+    "not_found": "Page non trouvée"
+  },
+  "image_disclaimer": "L'image peut différer du produit réel"
+}

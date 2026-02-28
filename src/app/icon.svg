@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32">
+  <!-- Background circle -->
+  <circle cx="16" cy="16" r="16" fill="#f4258c"/>
+  <!-- Shopping bag shape with ㅁ concept -->
+  <g fill="white">
+    <!-- Bag body (square like ㅁ) -->
+    <rect x="8" y="12" width="16" height="14" rx="2" ry="2"/>
+    <!-- Bag handles -->
+    <path d="M11 12 Q11 7, 16 7 Q21 7, 21 12" stroke="white" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <!-- Pink accent on bag -->
+  <rect x="10" y="14" width="12" height="10" rx="1" fill="#f4258c" opacity="0.3"/>
+</svg>

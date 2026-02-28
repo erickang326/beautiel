@@ -1,0 +1,66 @@
+{
+  "title": "Checkout",
+  "steps": {
+    "shipping": "Shipping",
+    "payment": "Payment",
+    "review": "Review"
+  },
+  "contact": {
+    "title": "Contact Information",
+    "email": "Email address",
+    "email_placeholder": "your@email.com",
+    "newsletter": "Email me with news and offers"
+  },
+  "shipping": {
+    "title": "Shipping Address",
+    "first_name": "First Name",
+    "last_name": "Last Name",
+    "address": "Address",
+    "address2": "Apartment, suite, etc. (optional)",
+    "city": "City",
+    "state": "State / Province",
+    "postal_code": "Postal Code",
+    "country": "Country",
+    "phone": "Phone (optional)"
+  },
+  "payment": {
+    "title": "Payment",
+    "subtitle": "All transactions are secure and encrypted.",
+    "card_number": "Card Number",
+    "expiry": "Expiry Date (MM/YY)",
+    "cvv": "Security Code",
+    "name_on_card": "Name on Card",
+    "paypal": "Pay with PayPal",
+    "methods": {
+      "card": "Credit Card",
+      "paypal": "PayPal"
+    }
+  },
+  "order_summary": {
+    "title": "Order Summary",
+    "subtotal": "Subtotal",
+    "shipping": "Shipping",
+    "tax": "Tax",
+    "discount": "Discount",
+    "total": "Total"
+  },
+  "buttons": {
+    "continue_to_payment": "Continue to Payment",
+    "place_order": "Place Order",
+    "pay_now": "Pay Now",
+    "processing": "Processing..."
+  },
+  "success": {
+    "title": "Thank you for your order!",
+    "message": "Your order has been placed successfully.",
+    "order_number": "Order Number",
+    "email_sent": "A confirmation email has been sent to",
+    "view_order": "View Order",
+    "continue_shopping": "Continue Shopping"
+  },
+  "error": {
+    "payment_failed": "Payment failed. Please try again.",
+    "invalid_address": "Please check your shipping address.",
+    "required_field": "This field is required."
+  }
+}

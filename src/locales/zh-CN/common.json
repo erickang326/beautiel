@@ -1,0 +1,60 @@
+{
+  "app": {
+    "name": "MyKoCo",
+    "tagline": "开启你的韩国美妆之旅"
+  },
+  "nav": {
+    "home": "首页",
+    "products": "产品",
+    "about": "关于我们",
+    "journal": "美妆日志",
+    "cart": "购物车",
+    "account": "账户",
+    "orders": "我的订单"
+  },
+  "hero": {
+    "title": "开启你的韩国美妆之旅",
+    "subtitle": "AI智能护肤咨询，正宗韩国化妆品",
+    "cta_shop": "立即购买",
+    "cta_consult": "获取AI咨询"
+  },
+  "buttons": {
+    "add_to_cart": "加入购物车",
+    "buy_now": "立即购买",
+    "checkout": "结账",
+    "continue_shopping": "继续购物",
+    "back": "返回",
+    "submit": "提交",
+    "cancel": "取消",
+    "save": "保存",
+    "remove": "删除",
+    "view_details": "查看详情",
+    "track_order": "追踪订单"
+  },
+  "cart": {
+    "title": "购物车",
+    "empty": "购物车是空的",
+    "subtotal": "小计",
+    "shipping": "运费",
+    "tax": "税费",
+    "total": "总计",
+    "free_shipping": "免费",
+    "checkout_note": "运费和税费将在结账时计算"
+  },
+  "footer": {
+    "newsletter_title": "订阅我们的新闻通讯",
+    "newsletter_placeholder": "输入您的邮箱",
+    "newsletter_button": "订阅",
+    "copyright": "© 2025 MyKoCo. 保留所有权利。"
+  },
+  "language": {
+    "select": "选择语言",
+    "current": "语言"
+  },
+  "loading": "加载中...",
+  "error": {
+    "general": "出现问题，请重试。",
+    "not_found": "页面未找到"
+  },
+  "image_disclaimer": "图片可能与实际产品有所不同"
+}

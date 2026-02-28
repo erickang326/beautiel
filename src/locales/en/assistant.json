@@ -1,0 +1,20 @@
+{
+  "title": "AI Skincare Consultant",
+  "concierge": "Concierge",
+  "welcome": "Welcome to MyKoCo! I'm your AI skincare consultant. I can help you find the perfect K-Beauty products for your skin. How may I assist you today?",
+  "placeholder": "Ask me anything about skincare...",
+  "thinking": "Thinking...",
+  "error": "I apologize, I'm having trouble connecting right now. Please try again.",
+  "suggestions": {
+    "title": "Quick Questions",
+    "items": [
+      "I have dry skin, what do you recommend?",
+      "Build me a K-Beauty routine",
+      "What's good for anti-aging?",
+      "I need help with acne"
+    ]
+  },
+  "product_added": "Added to cart!",
+  "view_product": "View Product",
+  "add_to_cart": "Add to Cart"
+}
